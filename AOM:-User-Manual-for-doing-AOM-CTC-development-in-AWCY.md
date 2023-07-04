@@ -42,9 +42,10 @@ The current AOM-CTC[1][2] consists of videos spanning from 270p to 4K HDR and wi
 2. Add the required CLI and build options to configure the run. 
 3. Enter either your IRC nick, or name, or email address. 
 > *Note*: Email notification will be coming from `<awcy-noreply@xiph.org>`; Make sure you whitelist this email. For more information on the current email notification frequency, please refer to FAQ-03. 
-4. If native CTC QPs are preferred, leave the "custom qualities column" blank. If you prefer a custom set of QP value/values, please provide as a "space separated values" [e.g., `120 130 140 150 160`]
+4. If native CTC QPs are preferred, leave the "custom qualities column" blank. If you prefer a custom set of QP value/values, please provide a "space-separated values" [e.g., `120 130 140 150 160`]
 5. Choose the desired CTC-Sets one by one. If the mandatory job is for a given configuration(s), please choose `mandatory` as the set value. While, if All sets in the AOM-CTC are required for testing, please choose `All`.
-6. Choose the desired CTC configuration [RA, LD, AI] one by one. If All configuration is
+6. Choose the desired CTC configuration [RA, LD, AI] one by one. If All configuration is chosen then the RA job will be Sequential GOP instead of parallel GOP. If parallel-GOP for RA job is specified, please select appropriate from the drop-down menu.
+
 
 # References
 [1]: CTCv4.0, CWG-C097, https://groups.aomedia.org/g/wg-codec/files/InputDocuments/C2022/CWG-C097/CWG-C097_AV2_CTC_v4.pdf [Protected]; 
