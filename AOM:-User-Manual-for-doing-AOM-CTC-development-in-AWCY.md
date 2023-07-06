@@ -101,6 +101,14 @@ Regular CTCv4.0 Anchor: https://beta.arewecompressedyet.com/?job=AVM-Research-v4
 Adaptive-Streaming CTCv4.0 Anchor: https://beta.arewecompressedyet.com/?job=AOM-CTCv4.0-AS-Anchor
 
 
+## Q5. What is the current availability of machines?
+Please navigate to Debug Menu and click on `get_machine_usage.json` to get the exact specifics on a slot-by-slot with a machine-by-machine basis. 
+![image](https://github.com/xiph/awcy/assets/10833993/1d7f09a1-f676-437d-94d9-f3a14a85e4d3)
+
+## Q6. What is the Hardware of the AWCY machines?
+XXXX
+
+
 # References
 [1]: CTCv4.0, CWG-C097, https://groups.aomedia.org/g/wg-codec/files/InputDocuments/C2022/CWG-C097/CWG-C097_AV2_CTC_v4.pdf [Protected]; 
 
