@@ -79,19 +79,26 @@ For a given run, users can download the full run data (even when running), as a 
 
 # FAQs
 
-## Q1/2. How to get access to AWCY?
+## Q1. How to get access to AWCY?
 Please email with official AOMedia ID to `mindfreeze at videolan dot org`, and CC `thomas.daede at vimeo dot com`
 
-## How to add my remote tracking for a given codec (AV1/AVM)?
+## Q2. How to add my remote tracking for a given codec (AV1/AVM)?
 Please email with official AOMedia ID to `mindfreeze at videolan dot org`, and CC `thomas.daede at vimeo dot com`
 
 
 ## Q3. What is the email notification frequency for a run?
-Currently in AWCY, we support notifying the user when,
-a) A set for a given configuration is completed 
-b) A configuration for a given configurations is completed 
-c) When all the run is completed
-d) When the job is failed/cancelled
+Currently, in AWCY, we support notifying the user when
+a) A set for a given configuration is completed.
+b) A configuration for a given configuration is completed.
+c) When all the run is completed.
+d) When a job is failed or cancelled.
+
+## Q4. What is the current CTC version deployed in AWCY?
+AOM-CTC version: CTCv4.0
+
+Regular CTCv4.0 Anchor: https://beta.arewecompressedyet.com/?job=AVM-Research-v4.0.0-Regular-All-CTCv4
+
+Adaptive-Streaming CTCv4.0 Anchor: https://beta.arewecompressedyet.com/?job=AOM-CTCv4.0-AS-Anchor
 
 
 # References
