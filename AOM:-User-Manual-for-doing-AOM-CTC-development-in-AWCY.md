@@ -65,7 +65,33 @@ In the current AWCY, anyone can generate CTC results [Please refer to FAQ-Q4 to 
 <img width="844" alt="image" src="https://github.com/xiph/awcy/assets/10833993/3f693d40-9931-4ced-9f45-f6a1a98f1e29">
 
 In the current deployment, a lightweight CSV export is also possible for a given AWCY run.
+
 <img width="310" alt="image" src="https://github.com/xiph/awcy/assets/10833993/818ec030-caf4-44f7-b023-19afc0c43944">
+
+For generating the results, it is not mandatory to wait till the job is finished, the AWCY is capable of producing partial CTC results and the XLSM/CSV version of the result will be available on request.
+
+
+## Downloading a CTC run (as zip)
+For a given run, users can download the full run data (even when running), as a zip. 
+
+<img width="484" alt="image" src="https://github.com/xiph/awcy/assets/10833993/31f0501d-48db-4621-b442-56cfe2e56d95">
+
+
+# FAQs
+
+## Q1/2. How to get access to AWCY?
+Please email with official AOMedia ID to `mindfreeze at videolan dot org`, and CC `thomas.daede at vimeo dot com`
+
+## How to add my remote tracking for a given codec (AV1/AVM)?
+Please email with official AOMedia ID to `mindfreeze at videolan dot org`, and CC `thomas.daede at vimeo dot com`
+
+
+## Q3. What is the email notification frequency for a run?
+Currently in AWCY, we support notifying the user when,
+a) A set for a given configuration is completed 
+b) A configuration for a given configurations is completed 
+c) When all the run is completed
+d) When the job is failed/cancelled
 
 
 # References
