@@ -36,15 +36,36 @@ The current AOM-CTC[1][2] consists of videos spanning from 270p to 4K HDR and wi
 4. Submit the job
 
 ### How to fill run information before submission
-1. Make sure the target commit hash is inside the tracking repositories in AWCY [Refere to FAQ-02 to add your upstream to AWCY tracker for a repository]. 
+1. Make sure the target commit hash is inside the tracking repositories in AWCY [Refere to FAQ-Q2 to add your upstream to AWCY tracker for a repository]. 
 > *Note*: Currently, the commit hash by default is empty, and on-submission of no-commit reference will cause a runtime failure.
 
 2. Add the required CLI and build options to configure the run. 
 3. Enter either your IRC nick, or name, or email address. 
-> *Note*: Email notification will be coming from `<awcy-noreply@xiph.org>`; Make sure you whitelist this email. For more information on the current email notification frequency, please refer to FAQ-03. 
+> *Note*: Email notification will be coming from `<awcy-noreply@xiph.org>`; Make sure you whitelist this email. For more information on the current email notification frequency, please refer to FAQ-Q3. 
 4. If native CTC QPs are preferred, leave the "custom qualities column" blank. If you prefer a custom set of QP value/values, please provide a "space-separated values" [e.g., `120 130 140 150 160`]
 5. Choose the desired CTC-Sets one by one. If the mandatory job is for a given configuration(s), please choose `mandatory` as the set value. While, if All sets in the AOM-CTC are required for testing, please choose `All`.
-6. Choose the desired CTC configuration [RA, LD, AI] one by one. If All configuration is chosen then the RA job will be Sequential GOP instead of parallel GOP. If parallel-GOP for RA job is specified, please select appropriate from the drop-down menu.
+
+![image](https://github.com/xiph/awcy/assets/10833993/47787ec5-7bcd-44ab-98ea-711b405fd286)
+
+6. Choose the desired CTC configuration [RA, LD, AI] one by one. If All configuration is chosen then the RA job will be Sequential GOP instead of parallel GOP. If Parallel-GOP is preferred, then manual selection would be required.
+
+![image](https://github.com/xiph/awcy/assets/10833993/9d0617ff-67fc-4be5-9aff-ca964196c156)
+
+## Submitting a custom build run
+
+For submitting an AWCY run with custom encode specification (e.g., disabling a tool or changing CMAKE config). Please specify at the Build options during the run submission. 
+
+![image](https://github.com/xiph/awcy/assets/10833993/7ba86aad-e002-4704-808f-5544f144564f)
+Example of extra build options
+
+
+## Generation of CTC XLSM results
+In the current AWCY, anyone can generate CTC results [Please refer to FAQ-Q4 to know the current CTC version deployed, and respective anchor runs to be used]. AWCY can also generate partial CTC-XLSM results.
+
+<img width="844" alt="image" src="https://github.com/xiph/awcy/assets/10833993/3f693d40-9931-4ced-9f45-f6a1a98f1e29">
+
+In the current deployment, a lightweight CSV export is also possible for a given AWCY run.
+<img width="310" alt="image" src="https://github.com/xiph/awcy/assets/10833993/818ec030-caf4-44f7-b023-19afc0c43944">
 
 
 # References
