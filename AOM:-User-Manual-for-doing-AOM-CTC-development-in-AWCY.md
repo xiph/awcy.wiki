@@ -39,7 +39,7 @@ The current AOM-CTC[1][2] consists of videos spanning from 270p to 4K HDR and wi
 1. Make sure the target commit hash is inside the tracking repositories in AWCY [Refere to FAQ-Q2 to add your upstream to AWCY tracker for a repository]. 
 > *Note*: Currently, the commit hash by default is empty, and on-submission of no-commit reference will cause a runtime failure.
 
-2. Add the required CLI and build options to configure the run. 
+2. Add the required CLI and build options to configure the run. (Refer [#submitting-a-custom-build-run](https://github.com/xiph/awcy/wiki/AOM%3A-User-Manual-for-doing-AOM-CTC-development-in-AWCY/#submitting-a-custom-build-run) for more information) 
 3. Enter either your IRC nick, or name, or email address. 
 > *Note*: Email notification will be coming from `<awcy-noreply@xiph.org>`; Make sure you whitelist this email. For more information on the current email notification frequency, please refer to FAQ-Q3. 
 4. If native CTC QPs are preferred, leave the "custom qualities column" blank. If you prefer a custom set of QP value/values, please provide a "space-separated values" [e.g., `120 130 140 150 160`]
@@ -74,7 +74,7 @@ For submitting an AWCY run with custom encode specification (e.g., disabling a t
 
 Example of extra build options
 
-## Submitting a custom runtime options for a run
+## Submitting custom runtime options for a run
 
 For submitting an AWCY run with custom runtime options (CLI flags). Please specify the options during the run submission. 
 
