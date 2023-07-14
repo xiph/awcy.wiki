@@ -55,15 +55,33 @@ The current AOM-CTC[1][2] consists of videos spanning from 270p to 4K HDR and wi
 For submitting an AOM-CTC regular run, users would need to utilise the CTC configuration section during the submission of the run. This includes selecting the required CTC configurations along with target sets (whether it is subset of video-sets, or mandatory sets, or all the videos).
 
 ## Part II: Submitting AOM-CTC Adaptive-streaming run
-For submitting an AOM-CTC Adaptive streaming run, users would need to be careful and need to do few things
+For submitting an AOM-CTC Adaptive streaming run, users would need to be careful and need to do two things, 
 
+<img width="310" alt="image" src="https://github.com/xiph/awcy/assets/10833993/3ee00dee-ea90-49da-ad7e-91faa85f0b2d">
 
-## Submitting a custom build run
+a) Choose "set" as `aomctc-a1-4k-as`
+b) Choose "Encoder" as `AVM Adaptive Streaming (AS)`/`AVM Adaptive Streaming GOP Parallel`.
 
-For submitting an AWCY run with custom encode specification (e.g., disabling a tool or changing CMAKE config). Please specify at the Build options during the run submission. 
+Later, provide the commit ID, runID, and other parameters as regular runs.
+
+Currently, it is not possible to submit both Regular and Adaptive-streaming together. We require two separate AWCY submissions to generate Regular and AS results. 
+
+## Submitting a Custom Build Run
+
+For submitting an AWCY run with custom encode specification (e.g., disabling a tool or changing CMAKE config). Please specify the Build options during the run submission. 
 
 ![image](https://github.com/xiph/awcy/assets/10833993/7ba86aad-e002-4704-808f-5544f144564f)
+
 Example of extra build options
+
+## Submitting a custom runtime options for a run
+
+For submitting an AWCY run with custom runtime options (CLI flags). Please specify the options during the run submission. 
+
+<img width="315" alt="image" src="https://github.com/xiph/awcy/assets/10833993/a1a9a22f-39a5-4b69-b5f6-3778df53dcbd">
+
+Example of extra runtime options
+
 
 
 ## Generation of CTC XLSM results
@@ -76,6 +94,9 @@ In the current deployment, a lightweight CSV export is also possible for a given
 <img width="310" alt="image" src="https://github.com/xiph/awcy/assets/10833993/818ec030-caf4-44f7-b023-19afc0c43944">
 
 For generating the results, it is not mandatory to wait till the job is finished, the AWCY is capable of producing partial CTC results and the XLSM/CSV version of the result will be available on request.
+
+
+> Note: Currently CTC Excel file generation takes ~3 minutes to generate and download the file, please keep the current AWCY window opened during generation. 
 
 
 ## Downloading a CTC run (as zip)
