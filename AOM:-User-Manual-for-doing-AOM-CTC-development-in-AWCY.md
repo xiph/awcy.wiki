@@ -51,6 +51,13 @@ The current AOM-CTC[1][2] consists of videos spanning from 270p to 4K HDR and wi
 
 ![image](https://github.com/xiph/awcy/assets/10833993/9d0617ff-67fc-4be5-9aff-ca964196c156)
 
+## Part I: Submitting AOM-CTC Regular Run 
+For submitting an AOM-CTC regular run, users would need to utilise the CTC configuration section during the submission of the run. This includes selecting the required CTC configurations along with target sets (whether it is subset of video-sets, or mandatory sets, or all the videos).
+
+## Part II: Submitting AOM-CTC Adaptive-streaming run
+For submitting an AOM-CTC Adaptive streaming run, users would need to be careful and need to do few things
+
+
 ## Submitting a custom build run
 
 For submitting an AWCY run with custom encode specification (e.g., disabling a tool or changing CMAKE config). Please specify at the Build options during the run submission. 
