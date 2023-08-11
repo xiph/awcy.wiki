@@ -105,6 +105,28 @@ For a given run, users can download the full run data (even when running), as a 
 <img width="484" alt="image" src="https://github.com/xiph/awcy/assets/10833993/31f0501d-48db-4621-b442-56cfe2e56d95">
 
 
+## Generating Convex-hull for Adaptive-streaming jobs
+
+Currently, the AWCY supports the generation of Convex-hull in the Frontend for quick visualisation for current AOM-CTC. 
+
+### Steps to generate
+1. Select the current AS Anchor Run. 
+2. Choose the desired target job. 
+<img width="549" alt="image" src="https://github.com/xiph/awcy/assets/10833993/932a3681-eb7f-4144-8bef-fd94b94d25a4">
+
+3. Wait for a minute to complete generation of the Convex-hull Curves 
+<img width="549" alt="image" src="https://github.com/xiph/awcy/assets/10833993/ace96cc8-5475-47c4-8e43-f8f621317bab">
+
+4. Once the BD-Rate is generated in the Table, try to Select the Convex-hull variant of the clip from the Clip drop-down. 
+
+<img width="274" alt="image" src="https://github.com/xiph/awcy/assets/10833993/6582b49c-a334-42d8-8e92-35311d290874">
+
+
+<img width="547" alt="image" src="https://github.com/xiph/awcy/assets/10833993/244b04c3-6199-4485-bf7d-30cdfab2b85a">
+
+
+
+
 # FAQs
 
 ## Q1. How to get access to AWCY?
