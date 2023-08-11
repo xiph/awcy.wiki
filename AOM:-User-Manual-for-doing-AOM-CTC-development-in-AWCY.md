@@ -134,9 +134,23 @@ Please navigate to Debug Menu and click on `get_machine_usage.json` to get the e
 ![image](https://github.com/xiph/awcy/assets/10833993/1d7f09a1-f676-437d-94d9-f3a14a85e4d3)
 
 ## Q6. What is the Hardware of the AWCY machines?
-XXXX
+Currently AWCY have 12 Runners in production, 
+All the runners are made of the same configuration. 
 
-
+They are listed below,
+```
+CPU: Intel Xeon Platinum 8280 (112) @ 2.700GHz [56 Cores, 112 Threads]
+RAM: 755GB
+BIOS Configuration,
+   Hyper-Threading   :   Enabled           
+   Hardware P-States :   Disabled          
+   Package C-State   :   C0/C1 state       
+   Processor C6      :   Disabled          
+Kernel Arguments: intel_pstate=disable intel_idle.max_cstate=0 numa_balance=disable nml_watchdog=0 nosoftlockup hpet=disablemce=off tsc=reliable memory_corruption_check=0
+OS: Ubuntu 22.04.3 LTS x86_64 with 5.15.0-78-generic
+Serverboard: https://www.intel.com/content/www/us/en/products/sku/89015/intel-server-board-s2600wft/specifications.html
+d
+```
 # References
 [1]: CTCv4.0, CWG-C097, https://groups.aomedia.org/g/wg-codec/files/InputDocuments/C2022/CWG-C097/CWG-C097_AV2_CTC_v4.pdf [Protected]; 
 
