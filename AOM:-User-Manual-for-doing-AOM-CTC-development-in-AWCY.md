@@ -149,7 +149,7 @@ BIOS Configuration,
 Kernel Arguments: intel_pstate=disable intel_idle.max_cstate=0 numa_balance=disable nml_watchdog=0 nosoftlockup hpet=disablemce=off tsc=reliable memory_corruption_check=0
 OS: Ubuntu 22.04.3 LTS x86_64 with 5.15.0-78-generic
 Serverboard: https://www.intel.com/content/www/us/en/products/sku/89015/intel-server-board-s2600wft/specifications.html
-d
+Disk: 512GB SSD [INTEL SSDSCKKI51]
 ```
 # References
 [1]: CTCv4.0, CWG-C097, https://groups.aomedia.org/g/wg-codec/files/InputDocuments/C2022/CWG-C097/CWG-C097_AV2_CTC_v4.pdf [Protected]; 
