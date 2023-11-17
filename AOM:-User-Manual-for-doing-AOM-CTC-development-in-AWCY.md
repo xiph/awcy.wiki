@@ -128,7 +128,7 @@ Currently, the AWCY supports the generation of Convex-hull in the Frontend for q
 In AWCY, we have a dedicated [service](https://gitlab.com/mindfreeze/avm-webhook) which creates a nighty run for at every night ~00:30 UTC+0:00.
 
 ### Nightly Configuration
-- AVM Research Anchor 5.0
+- Current [HEAD commit](https://gitlab.com/api/v4/projects/28773770/repository/commits/main) from AVM on that day
 - AOM-CTC Mandatory Set
 - 17 Frames
 - For videos >2K resolution (A1/A2/B1), we run the encodes with `--tile-columns=2 --threads=3 --row-mt=0` [3 Threads]
