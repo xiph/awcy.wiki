@@ -1,6 +1,4 @@
 Author: vibhoothi \<mindfreeze at videolan dot org\>
-# * WIP DOCUMENT*
-
 
 #  Introduction
 
@@ -125,6 +123,23 @@ Currently, the AWCY supports the generation of Convex-hull in the Frontend for q
 <img width="547" alt="image" src="https://github.com/xiph/awcy/assets/10833993/244b04c3-6199-4485-bf7d-30cdfab2b85a">
 
 
+## AVM Nightly Jobs
+
+In AWCY, we have a dedicated [service](https://gitlab.com/mindfreeze/avm-webhook) which creates a nighty run for at every night ~00:30 UTC+0:00.
+
+### Nightly Configuration
+- AVM Research Anchor 5.0
+- AOM-CTC Mandatory Set
+- 17 Frames
+- For videos >2K resolution (A1/A2/B1), we run the encodes with `--tile-columns=2 --threads=3 --row-mt=0` [3 Threads]
+
+### Machine usage for nightly
+- ((8 A1 (4K) Videos + 20 A2 (2K) Videos + 10 B1 (2K) Videos) * 3 threads + (9 B2 (~2K) + 4 A5 (270p) + 6 A4 (360p) + 8 A3 (720p)) * 1 threads) * 6 QPs ~ 846 Slots of the AWCY machine, around 7.5 machines in-use. 
+- Currently, it is floating between 15-20 hours for the nightly run depending on the CTC Version in-use. [Updated on 20231217]
+
+## SVT-AV1 Periodic Encode Jobs
+
+TO-Be-Filled
 
 
 # FAQs
